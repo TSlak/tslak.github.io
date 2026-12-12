@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ru">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta
+            name="description"
+            content="GymApp — локальный дневник силовых тренировок для Android и браузера."
+        />
+        <title>GymApp — дневник тренировок</title>
+        <style>
+            :root {
+                color-scheme: dark;
+                font:
+                    1.125rem / 1.6 system-ui,
+                    sans-serif;
+                color: #f4f4f4;
+                background: #101010;
+            }
+
+            body {
+                max-width: 42rem;
+                margin: 0 auto;
+                padding: 1rem 1rem 3rem;
+            }
+
+            header {
+                padding: 1rem;
+                background: #006f94;
+            }
+
+            h1 {
+                margin: 0;
+                font-size: 2.5rem;
+                font-weight: 400;
+            }
+
+            header p {
+                margin: 0.25rem 0 0;
+            }
+
+            h2 {
+                font-weight: 500;
+            }
+
+            a {
+                color: #83dfff;
+            }
+
+            nav a {
+                display: inline-flex;
+                min-height: 44px;
+                align-items: center;
+                margin-right: 1rem;
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <h1>GymApp</h1>
+            <p>Локальный дневник силовых тренировок для Android и браузера.</p>
+        </header>
+        <nav aria-label="Информация о приложении">
+            <a href="privacy.html">Политика конфиденциальности</a>
+            <a href="#terms">Условия использования</a>
+        </nav>
+        <main>
+            <h2>Дневник тренировок</h2>
+            <p>
+                Составляйте программы, записывайте вес и повторения в подходах, пользуйтесь таймером
+                отдыха и отслеживайте прогресс по упражнениям. Дневник хранится на вашем устройстве.
+                Для ведения записей аккаунт не нужен.
+            </p>
+
+            <h2>Резервные копии</h2>
+            <p>
+                Дневник можно сохранить в JSON-файл и восстановить на другом устройстве. В сборке с
+                настроенным облачным копированием можно подключить Google Диск. После вашего
+                согласия GymApp будет сохранять копии дневника на вашем Диске после завершения
+                тренировок.
+            </p>
+
+            <h2 id="terms">Условия использования</h2>
+            <p>
+                Очистка данных приложения или сайта удаляет локальные записи. Восстановление из
+                копии заменяет текущий дневник после вашего подтверждения. Для хранения копий на
+                Google Диске действуют условия Google.
+            </p>
+        </main>
+    </body>
+</html>
